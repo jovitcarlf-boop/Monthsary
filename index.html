@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Monthsary, My Love 💕</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ========== LANDING SCREEN ========== -->
+  <div id="landing" class="landing">
+    <div class="petals-container" id="petals"></div>
+    <div class="landing-content">
+      <p class="landing-sub">for my one and only</p>
+      <h1 class="landing-title">A Little Something<br/><em>Just for You</em></h1>
+      <button class="open-btn" id="openBtn">
+        <span class="btn-text">Open Your Gift 🎁</span>
+        <span class="btn-ring"></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <div id="mainContent" class="main hidden">
+
+    <!-- FLOATING PETALS -->
+    <div class="petals-container" id="mainPetals"></div>
+
+    <!-- MUSIC PLAYER -->
+    <div class="music-player" id="musicPlayer">
+      <audio id="bgMusic" loop>
+        <!-- 🎵 EDIT: Replace "your-song.mp3" with your actual music file name -->
+        <source src="your-song.mp3" type="audio/mpeg"/>
+      </audio>
+      <button class="music-btn" id="musicBtn" title="Play/Pause Music">
+        <span id="musicIcon">▶</span>
+      </button>
+      <span class="music-label">Our Song</span>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="hero-badge">
+        <!-- 🔢 EDIT: Change the number below -->
+        <span class="badge-num">15</span>
+        <span class="badge-text">Months</span>
+      </div>
+      <p class="hero-eyebrow">Happy Monthsary</p>
+      <!-- ✍️ EDIT: Your partner's name below -->
+      <h1 class="hero-title">To My <em>Forever</em>, Kimberly</h1>
+      <p class="hero-date">
+        <!-- 📅 EDIT: Your anniversary date -->
+        Since March 27, 2024
+      </p>
+    </section>
+
+    <!-- MESSAGE SECTION -->
+    <section class="message-section">
+      <div class="message-card">
+        <div class="quote-mark">"</div>
+        <!-- 💌 EDIT: Your personal message below -->
+        <p class="message-text">
+          Fifthteen months ago, you walked into my life and everything changed —
+          in the most beautiful way. Every morning I wake up grateful that
+          I get to call you mine. You make ordinary days feel like magic,
+          and hard days feel survivable just by being there.
+        </p>
+        <p class="message-text">
+          I love the way you laugh, the way you care. Every moment with you is a memory I hold close.
+          Thank you for choosing me, every single day.
+        </p>
+        <p class="message-signature">
+          Forever yours,<br/>
+          <!-- ✍️ EDIT: Your name below -->
+          <em>Carl 💕</em>
+        </p>
+        <div class="quote-mark close-quote">"</div>
+      </div>
+    </section>
+
+    <!-- PHOTO GALLERY -->
+    <section class="gallery-section">
+      <h2 class="section-title">Our <em>Memories</em></h2>
+      <p class="section-sub">Little moments, forever treasured</p>
+
+      <!-- CAROUSEL -->
+      <div class="carousel-wrapper">
+        <div class="carousel" id="carousel">
+
+          <!-- 🖼️ EDIT: Replace image src with your own photo filenames -->
+          <!-- Add or remove <div class="carousel-slide"> blocks as needed -->
+
+          <div class="carousel-slide active">
+            <img src="photo1.jpg" alt="Memory 1" onerror="this.parentElement.classList.add('placeholder')"/>
+            <div class="slide-caption">Our first date 🌸</div>
+          </div>
+
+          <div class="carousel-slide">
+            <img src="photo2.jpg" alt="Memory 2" onerror="this.parentElement.classList.add('placeholder')"/>
+            <div class="slide-caption">That perfect evening ✨</div>
+          </div>
+
+          <div class="carousel-slide">
+            <img src="photo3.jpg" alt="Memory 3" onerror="this.parentElement.classList.add('placeholder')"/>
+            <div class="slide-caption">Laughing like always 😂</div>
+          </div>
+
+          <div class="carousel-slide">
+            <img src="photo4.jpg" alt="Memory 4" onerror="this.parentElement.classList.add('placeholder')"/>
+            <div class="slide-caption">Us, always 🫶</div>
+          </div>
+
+        </div>
+
+        <!-- Controls -->
+        <button class="carousel-btn prev" id="prevBtn">&#8249;</button>
+        <button class="carousel-btn next" id="nextBtn">&#8250;</button>
+
+        <!-- Dots -->
+        <div class="carousel-dots" id="carouselDots"></div>
+      </div>
+    </section>
+
+    <!-- REASONS SECTION -->
+    <section class="reasons-section">
+      <h2 class="section-title">Reasons I <em>Love You</em></h2>
+      <div class="reasons-grid">
+        <!-- 💝 EDIT: Change these reasons to your own -->
+        <div class="reason-card"><span class="reason-icon">😊</span><p>Your smile that lights up every room</p></div>
+        <div class="reason-card"><span class="reason-icon">🤝</span><p>How you always show up for me</p></div>
+        <div class="reason-card"><span class="reason-icon">🧠</span><p>Your brilliant, beautiful mind</p></div>
+        <div class="reason-card"><span class="reason-icon">💪</span><p>Your strength when things get hard</p></div>
+        <div class="reason-card"><span class="reason-icon">😂</span><p>Making me laugh every single day</p></div>
+        <div class="reason-card"><span class="reason-icon">🌙</span><p>Late-night talks that feel like home</p></div>
+      </div>
+    </section>
+
+    <!-- CLOSING -->
+    <section class="closing-section">
+      <div class="heart-big">💕</div>
+      <h2 class="closing-title">Here's to many<br/><em>more months together</em></h2>
+      <p class="closing-text">I love you more than words can say.</p>
+      <div class="closing-hearts">
+        <span>❤️</span><span>🧡</span><span>💛</span><span>💚</span><span>💙</span><span>💜</span><span>🩷</span>
+      </div>
+    </section>
+
+    <footer class="footer">Made with love, just for you 💌</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
